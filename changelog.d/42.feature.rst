@@ -1,0 +1,3 @@
+Added support for lidar-derived topobathymetric datasets from channel margins as
+supplemental input to the eHydro survey data, following the workflow described
+in Sylvester and Hartman (2025).

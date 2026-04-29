@@ -1,0 +1,3 @@
+Added user-configurable upper and lower shoaling rate limits via ``Run_CSAT.bat``.
+Previously these bounds (+30 ft/yr, −15 ft/yr) were hard-coded in ``CSAT.py``
+and required source code editing to change.

@@ -1,0 +1,4 @@
+Fixed zero-padding artifact in the weighted average with spatial filtering method
+(``WeightedAvgRate_MedFilt_ftPerYr``) that incorrectly assigned a shoaling rate
+of zero to pixels near reach corners when more than half of the 7×7 kernel fell
+outside the channel boundary.

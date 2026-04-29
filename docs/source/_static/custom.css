@@ -1,0 +1,10 @@
+/* CSAT Documentation — minimal custom overrides */
+
+/* Consistent monospace styling for parameter names and file paths */
+code.literal {
+    background: #f0f0f0;
+    padding: 1px 4px;
+    border-radius: 3px;
+    font-size: 0.9em;
+    color: #c0392b;
+}
